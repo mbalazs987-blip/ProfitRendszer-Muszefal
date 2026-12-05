@@ -8,9 +8,10 @@
   },
   "elo_allapotok": {
     "ILLESZTES_HIANYZIK": 1,
-    "MODELL_ELO_BIZONYITOTT": 2,
+    "MODELL_ELO_BIZONYITOTT": 1,
     "ODDS_FORRASHIBA": 1,
     "ODDS_FORRAS_BEKOETES_HIANYZIK": 30,
+    "PAPER_UTVONAL_ELO_BIZONYITOTT": 1,
     "PORTFOLIOIG_ELJUTOTT": 2,
     "VAR_AKTIV_ODDSRA": 12
   },
@@ -22,11 +23,11 @@
       "elszamolasi_allapot": "PAPER_ELSZAMOLHATO",
       "statikus_szerzodes_rendben": true,
       "elo_allapot": "PORTFOLIOIG_ELJUTOTT",
-      "odds": 21,
+      "odds": 18,
       "sportadat": 13,
-      "ellenorzott": 12,
-      "aktiv_modell": 12,
-      "portfolio": 5,
+      "ellenorzott": 13,
+      "aktiv_modell": 13,
+      "portfolio": 3,
       "kovetkezo_teendo": "portfóliójelölt van; a végső kapu és PAPER naplózás még nincs igazolva"
     },
     {
@@ -105,13 +106,13 @@
       "modellprofil_rendben": true,
       "elszamolasi_allapot": "PAPER_ELSZAMOLHATO",
       "statikus_szerzodes_rendben": true,
-      "elo_allapot": "MODELL_ELO_BIZONYITOTT",
-      "odds": 16,
+      "elo_allapot": "PAPER_UTVONAL_ELO_BIZONYITOTT",
+      "odds": 17,
       "sportadat": 15,
-      "ellenorzott": 4,
-      "aktiv_modell": 4,
-      "portfolio": 0,
-      "kovetkezo_teendo": "élő eseményhez aktív modell készült"
+      "ellenorzott": 6,
+      "aktiv_modell": 6,
+      "portfolio": 2,
+      "kovetkezo_teendo": "az aktuális jelölt a végső kapun át a PAPER naplóba jutott; ez még nem profitbizonyítás"
     },
     {
       "sportag": "beach_soccer",
@@ -400,10 +401,10 @@
       "elszamolasi_allapot": "PAPER_ELSZAMOLHATO",
       "statikus_szerzodes_rendben": true,
       "elo_allapot": "MODELL_ELO_BIZONYITOTT",
-      "odds": 16,
-      "sportadat": 26,
-      "ellenorzott": 16,
-      "aktiv_modell": 16,
+      "odds": 12,
+      "sportadat": 32,
+      "ellenorzott": 12,
+      "aktiv_modell": 12,
       "portfolio": 0,
       "kovetkezo_teendo": "élő eseményhez aktív modell készült"
     },
@@ -586,7 +587,7 @@
       "sportadat": 10,
       "ellenorzott": 43,
       "aktiv_modell": 43,
-      "portfolio": 39,
+      "portfolio": 13,
       "kovetkezo_teendo": "portfóliójelölt van; a végső kapu és PAPER naplózás még nincs igazolva"
     },
     {
@@ -653,7 +654,7 @@
       "statikus_szerzodes_rendben": true,
       "elo_allapot": "VAR_AKTIV_ODDSRA",
       "odds": 0,
-      "sportadat": 3,
+      "sportadat": 4,
       "ellenorzott": 0,
       "aktiv_modell": 0,
       "portfolio": 0,
@@ -685,7 +686,7 @@
       "ellenorzott": 0,
       "aktiv_modell": 0,
       "portfolio": 0,
-      "kovetkezo_teendo": "jelenleg nincs aktív odds-esemény; élő bizonyítás még nem lehetséges; ingyenes odds-forrás: NINCS_KOZOLT_AR"
+      "kovetkezo_teendo": "jelenleg nincs aktív odds-esemény; élő bizonyítás még nem lehetséges; ingyenes odds-forrás: NINCS_JOVOBELI_ESEMENY"
     }
   ]
 }
