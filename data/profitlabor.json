@@ -1,16 +1,16 @@
 {
   "teljes": {
-    "tetek": 307,
-    "nyert": 120,
-    "vesztett": 187,
+    "tetek": 309,
+    "nyert": 121,
+    "vesztett": 188,
     "visszajar": 0,
-    "megforgatott_toke": 574.6525,
-    "nyereseg_veszteseg": 37.9033,
-    "megterules_szazalek": 6.5959,
-    "talalati_arany_szazalek": 39.0879,
-    "atlag_szorzo": 3.6924,
+    "megforgatott_toke": 578.6525,
+    "nyereseg_veszteseg": 48.9033,
+    "megterules_szazalek": 8.4512,
+    "talalati_arany_szazalek": 39.1586,
+    "atlag_szorzo": 3.7138,
     "max_visszaeses": 47.0132,
-    "brier_pontszam": 0.232962
+    "brier_pontszam": 0.233363
   },
   "teljes_torteneti": {
     "tetek": null,
@@ -111,17 +111,17 @@
       "brier_pontszam": 0.212391
     },
     "soccer": {
-      "tetek": 71,
-      "nyert": 21,
-      "vesztett": 50,
+      "tetek": 73,
+      "nyert": 22,
+      "vesztett": 51,
       "visszajar": 0,
-      "megforgatott_toke": 134.7032,
-      "nyereseg_veszteseg": 29.0996,
-      "megterules_szazalek": 21.6028,
-      "talalati_arany_szazalek": 29.5775,
-      "atlag_szorzo": 4.9738,
+      "megforgatott_toke": 138.7032,
+      "nyereseg_veszteseg": 40.0996,
+      "megterules_szazalek": 28.9104,
+      "talalati_arany_szazalek": 30.137,
+      "atlag_szorzo": 5.0293,
       "max_visszaeses": 26.783,
-      "brier_pontszam": 0.210461
+      "brier_pontszam": 0.212774
     },
     "tennis": {
       "tetek": 19,
@@ -139,14 +139,14 @@
   },
   "uj_modell_bizonyitasi_minta": {
     "teljes": {
-      "tetek": 113,
-      "nyert": 54,
-      "vesztett": 59,
+      "tetek": 115,
+      "nyert": 55,
+      "vesztett": 60,
       "visszajar": 0,
-      "megforgatott_toke": 205.9391,
-      "nyereseg_veszteseg": 54.9693,
-      "megterules_szazalek": 26.692,
-      "talalati_arany_szazalek": 47.7876
+      "megforgatott_toke": 209.9391,
+      "nyereseg_veszteseg": 65.9693,
+      "megterules_szazalek": 31.4231,
+      "talalati_arany_szazalek": 47.8261
     },
     "sportag_szerint": {
       "american_football": {
@@ -159,7 +159,7 @@
         "tetek": 2
       },
       "soccer": {
-        "tetek": 21
+        "tetek": 23
       },
       "tennis": {
         "tetek": 16
