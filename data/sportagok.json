@@ -8,11 +8,10 @@
   },
   "elo_allapotok": {
     "MODELL_ELO_BIZONYITOTT": 2,
-    "ODDS_FORRASHIBA": 1,
     "ODDS_FORRAS_BEKOETES_HIANYZIK": 30,
     "PAPER_UTVONAL_ELO_BIZONYITOTT": 1,
     "PORTFOLIOIG_ELJUTOTT": 1,
-    "VAR_AKTIV_ODDSRA": 13
+    "VAR_AKTIV_ODDSRA": 14
   },
   "sportagak": [
     {
@@ -22,7 +21,7 @@
       "elszamolasi_allapot": "PAPER_ELSZAMOLHATO",
       "statikus_szerzodes_rendben": true,
       "elo_allapot": "PORTFOLIOIG_ELJUTOTT",
-      "odds": 16,
+      "odds": 15,
       "sportadat": 13,
       "ellenorzott": 13,
       "aktiv_modell": 13,
@@ -106,7 +105,7 @@
       "elszamolasi_allapot": "PAPER_ELSZAMOLHATO",
       "statikus_szerzodes_rendben": true,
       "elo_allapot": "MODELL_ELO_BIZONYITOTT",
-      "odds": 16,
+      "odds": 14,
       "sportadat": 15,
       "ellenorzott": 9,
       "aktiv_modell": 9,
@@ -217,13 +216,13 @@
       "modellprofil_rendben": true,
       "elszamolasi_allapot": "PAPER_ELSZAMOLHATO",
       "statikus_szerzodes_rendben": true,
-      "elo_allapot": "ODDS_FORRASHIBA",
+      "elo_allapot": "VAR_AKTIV_ODDSRA",
       "odds": 0,
       "sportadat": 0,
       "ellenorzott": 0,
       "aktiv_modell": 0,
       "portfolio": 0,
-      "kovetkezo_teendo": "sikertelen adatlekérés; nem eseményhiány; ingyenes odds-forrás: FORRASHIBA"
+      "kovetkezo_teendo": "jelenleg nincs aktív odds-esemény; élő bizonyítás még nem lehetséges; ingyenes odds-forrás: NINCS_JOVOBELI_ESEMENY"
     },
     {
       "sportag": "curling",
@@ -400,10 +399,10 @@
       "elszamolasi_allapot": "PAPER_ELSZAMOLHATO",
       "statikus_szerzodes_rendben": true,
       "elo_allapot": "MODELL_ELO_BIZONYITOTT",
-      "odds": 15,
-      "sportadat": 29,
-      "ellenorzott": 15,
-      "aktiv_modell": 15,
+      "odds": 13,
+      "sportadat": 27,
+      "ellenorzott": 13,
+      "aktiv_modell": 13,
       "portfolio": 0,
       "kovetkezo_teendo": "élő eseményhez aktív modell készült"
     },
@@ -582,11 +581,11 @@
       "elszamolasi_allapot": "PAPER_ELSZAMOLHATO",
       "statikus_szerzodes_rendben": true,
       "elo_allapot": "PAPER_UTVONAL_ELO_BIZONYITOTT",
-      "odds": 26,
-      "sportadat": 4,
-      "ellenorzott": 26,
-      "aktiv_modell": 26,
-      "portfolio": 2,
+      "odds": 19,
+      "sportadat": 3,
+      "ellenorzott": 19,
+      "aktiv_modell": 19,
+      "portfolio": 4,
       "kovetkezo_teendo": "az aktuális jelölt a végső kapun át a PAPER naplóba jutott; ez még nem profitbizonyítás"
     },
     {
@@ -653,11 +652,11 @@
       "statikus_szerzodes_rendben": true,
       "elo_allapot": "VAR_AKTIV_ODDSRA",
       "odds": 0,
-      "sportadat": 0,
+      "sportadat": 2,
       "ellenorzott": 0,
       "aktiv_modell": 0,
       "portfolio": 0,
-      "kovetkezo_teendo": "jelenleg nincs aktív odds-esemény; élő bizonyítás még nem lehetséges; ingyenes odds-forrás: NINCS_KOZOLT_AR"
+      "kovetkezo_teendo": "sportadat van, de jelenleg nincs aktív odds-esemény; ingyenes odds-forrás: NINCS_KOZOLT_AR"
     },
     {
       "sportag": "volleyball",
