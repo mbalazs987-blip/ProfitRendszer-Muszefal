@@ -1,16 +1,16 @@
 {
   "teljes": {
-    "tetek": 315,
-    "nyert": 122,
-    "vesztett": 193,
+    "tetek": 323,
+    "nyert": 124,
+    "vesztett": 199,
     "visszajar": 0,
-    "megforgatott_toke": 588.6525,
-    "nyereseg_veszteseg": 42.5831,
-    "megterules_szazalek": 7.234,
-    "talalati_arany_szazalek": 38.7302,
-    "atlag_szorzo": 3.7306,
+    "megforgatott_toke": 604.6525,
+    "nyereseg_veszteseg": 41.0631,
+    "megterules_szazalek": 6.7912,
+    "talalati_arany_szazalek": 38.3901,
+    "atlag_szorzo": 3.7254,
     "max_visszaeses": 47.0132,
-    "brier_pontszam": 0.232034
+    "brier_pontszam": 0.231423
   },
   "teljes_torteneti": {
     "tetek": null,
@@ -33,17 +33,17 @@
   },
   "sportag_szerint": {
     "american_football": {
-      "tetek": 39,
-      "nyert": 12,
-      "vesztett": 27,
+      "tetek": 43,
+      "nyert": 13,
+      "vesztett": 30,
       "visszajar": 0,
-      "megforgatott_toke": 73.3141,
-      "nyereseg_veszteseg": -12.4734,
-      "megterules_szazalek": -17.0136,
-      "talalati_arany_szazalek": 30.7692,
-      "atlag_szorzo": 3.4167,
-      "max_visszaeses": 23.075,
-      "brier_pontszam": 0.245226
+      "megforgatott_toke": 81.3141,
+      "nyereseg_veszteseg": -12.7934,
+      "megterules_szazalek": -15.7333,
+      "talalati_arany_szazalek": 30.2326,
+      "atlag_szorzo": 3.4163,
+      "max_visszaeses": 25.075,
+      "brier_pontszam": 0.241747
     },
     "baseball": {
       "tetek": 56,
@@ -111,17 +111,17 @@
       "brier_pontszam": 0.212391
     },
     "soccer": {
-      "tetek": 77,
-      "nyert": 22,
-      "vesztett": 55,
+      "tetek": 81,
+      "nyert": 23,
+      "vesztett": 58,
       "visszajar": 0,
-      "megforgatott_toke": 146.7032,
-      "nyereseg_veszteseg": 32.0996,
-      "megterules_szazalek": 21.8806,
-      "talalati_arany_szazalek": 28.5714,
-      "atlag_szorzo": 5.0752,
+      "megforgatott_toke": 154.7032,
+      "nyereseg_veszteseg": 30.8996,
+      "megterules_szazalek": 19.9735,
+      "talalati_arany_szazalek": 28.3951,
+      "atlag_szorzo": 5.0036,
       "max_visszaeses": 26.783,
-      "brier_pontszam": 0.20812
+      "brier_pontszam": 0.208061
     },
     "tennis": {
       "tetek": 19,
@@ -139,18 +139,18 @@
   },
   "uj_modell_bizonyitasi_minta": {
     "teljes": {
-      "tetek": 121,
-      "nyert": 56,
-      "vesztett": 65,
+      "tetek": 129,
+      "nyert": 58,
+      "vesztett": 71,
       "visszajar": 0,
-      "megforgatott_toke": 219.9391,
-      "nyereseg_veszteseg": 59.6491,
-      "megterules_szazalek": 27.1207,
-      "talalati_arany_szazalek": 46.281
+      "megforgatott_toke": 235.9391,
+      "nyereseg_veszteseg": 58.1291,
+      "megterules_szazalek": 24.6373,
+      "talalati_arany_szazalek": 44.9612
     },
     "sportag_szerint": {
       "american_football": {
-        "tetek": 20
+        "tetek": 24
       },
       "basketball": {
         "tetek": 56
@@ -159,7 +159,7 @@
         "tetek": 2
       },
       "soccer": {
-        "tetek": 27
+        "tetek": 31
       },
       "tennis": {
         "tetek": 16
