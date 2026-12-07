@@ -4084,5 +4084,23 @@
     "megbizhatosag": 0.6937500000000001,
     "becsult_elony_szazalek": 74.12655,
     "iroda": "DraftKings"
+  },
+  {
+    "tet_id": "3b7ae01d89c0f081",
+    "esemeny_id": "7fe20af678a68624",
+    "sportag": "basketball",
+    "piac": "spread",
+    "hazai": "Memphis Grizzlies",
+    "vendeg": "San Antonio Spurs",
+    "kimenetel": "Memphis Grizzlies",
+    "meresi_pont_ora": 48,
+    "adat_ideje": "2026-12-07T03:00:12.295923+00:00",
+    "esemeny_ideje": "2026-12-09T02:30:00+00:00",
+    "szorzo": 1.9523809523809523,
+    "becsult_esely": 0.585774,
+    "piaci_esely": 0.4891657638136511,
+    "megbizhatosag": 0.6937500000000001,
+    "becsult_elony_szazalek": 14.3654,
+    "iroda": "DraftKings"
   }
 ]
