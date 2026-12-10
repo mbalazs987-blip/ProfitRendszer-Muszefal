@@ -1,16 +1,16 @@
 {
   "teljes": {
-    "tetek": 338,
+    "tetek": 339,
     "nyert": 130,
-    "vesztett": 208,
+    "vesztett": 209,
     "visszajar": 0,
-    "megforgatott_toke": 626.3498,
-    "nyereseg_veszteseg": 34.1555,
-    "megterules_szazalek": 5.4531,
-    "talalati_arany_szazalek": 38.4615,
-    "atlag_szorzo": 3.6909,
+    "megforgatott_toke": 628.3498,
+    "nyereseg_veszteseg": 32.1555,
+    "megterules_szazalek": 5.1175,
+    "talalati_arany_szazalek": 38.3481,
+    "atlag_szorzo": 3.6891,
     "max_visszaeses": 47.0132,
-    "brier_pontszam": 0.230844
+    "brier_pontszam": 0.230907
   },
   "teljes_torteneti": {
     "tetek": null,
@@ -111,17 +111,17 @@
       "brier_pontszam": 0.212391
     },
     "soccer": {
-      "tetek": 84,
+      "tetek": 85,
       "nyert": 24,
-      "vesztett": 60,
+      "vesztett": 61,
       "visszajar": 0,
-      "megforgatott_toke": 159.5976,
-      "nyereseg_veszteseg": 27.9729,
-      "megterules_szazalek": 17.5271,
-      "talalati_arany_szazalek": 28.5714,
-      "atlag_szorzo": 4.9892,
+      "megforgatott_toke": 161.5976,
+      "nyereseg_veszteseg": 25.9729,
+      "megterules_szazalek": 16.0726,
+      "talalati_arany_szazalek": 28.2353,
+      "atlag_szorzo": 4.9664,
       "max_visszaeses": 26.783,
-      "brier_pontszam": 0.205668
+      "brier_pontszam": 0.206215
     },
     "tennis": {
       "tetek": 19,
@@ -139,14 +139,14 @@
   },
   "uj_modell_bizonyitasi_minta": {
     "teljes": {
-      "tetek": 144,
+      "tetek": 145,
       "nyert": 64,
-      "vesztett": 80,
+      "vesztett": 81,
       "visszajar": 0,
-      "megforgatott_toke": 257.6364,
-      "nyereseg_veszteseg": 51.2215,
-      "megterules_szazalek": 19.8813,
-      "talalati_arany_szazalek": 44.4444
+      "megforgatott_toke": 259.6364,
+      "nyereseg_veszteseg": 49.2215,
+      "megterules_szazalek": 18.9579,
+      "talalati_arany_szazalek": 44.1379
     },
     "sportag_szerint": {
       "american_football": {
@@ -159,7 +159,7 @@
         "tetek": 2
       },
       "soccer": {
-        "tetek": 34
+        "tetek": 35
       },
       "tennis": {
         "tetek": 16
