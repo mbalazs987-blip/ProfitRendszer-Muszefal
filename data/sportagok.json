@@ -8,10 +8,11 @@
   },
   "elo_allapotok": {
     "ILLESZTES_HIANYZIK": 1,
-    "MODELL_ELO_BIZONYITOTT": 3,
+    "MODELL_ELO_BIZONYITOTT": 2,
     "ODDS_FORRASHIBA": 1,
     "ODDS_FORRAS_BEKOETES_HIANYZIK": 30,
     "PAPER_UTVONAL_ELO_BIZONYITOTT": 1,
+    "PORTFOLIOIG_ELJUTOTT": 1,
     "VAR_AKTIV_ODDSRA": 12
   },
   "sportagak": [
@@ -26,7 +27,7 @@
       "sportadat": 14,
       "ellenorzott": 13,
       "aktiv_modell": 13,
-      "portfolio": 2,
+      "portfolio": 9,
       "kovetkezo_teendo": "az aktuális jelölt a végső kapun át a PAPER naplóba jutott; ez még nem profitbizonyítás"
     },
     {
@@ -106,10 +107,10 @@
       "elszamolasi_allapot": "PAPER_ELSZAMOLHATO",
       "statikus_szerzodes_rendben": true,
       "elo_allapot": "MODELL_ELO_BIZONYITOTT",
-      "odds": 19,
-      "sportadat": 22,
-      "ellenorzott": 8,
-      "aktiv_modell": 8,
+      "odds": 6,
+      "sportadat": 26,
+      "ellenorzott": 1,
+      "aktiv_modell": 1,
       "portfolio": 0,
       "kovetkezo_teendo": "élő eseményhez aktív modell készült"
     },
@@ -400,10 +401,10 @@
       "elszamolasi_allapot": "PAPER_ELSZAMOLHATO",
       "statikus_szerzodes_rendben": true,
       "elo_allapot": "MODELL_ELO_BIZONYITOTT",
-      "odds": 7,
-      "sportadat": 24,
-      "ellenorzott": 7,
-      "aktiv_modell": 7,
+      "odds": 4,
+      "sportadat": 26,
+      "ellenorzott": 4,
+      "aktiv_modell": 4,
       "portfolio": 0,
       "kovetkezo_teendo": "élő eseményhez aktív modell készült"
     },
@@ -581,13 +582,13 @@
       "modellprofil_rendben": true,
       "elszamolasi_allapot": "PAPER_ELSZAMOLHATO",
       "statikus_szerzodes_rendben": true,
-      "elo_allapot": "MODELL_ELO_BIZONYITOTT",
+      "elo_allapot": "PORTFOLIOIG_ELJUTOTT",
       "odds": 44,
-      "sportadat": 9,
+      "sportadat": 10,
       "ellenorzott": 42,
       "aktiv_modell": 42,
-      "portfolio": 0,
-      "kovetkezo_teendo": "élő eseményhez aktív modell készült"
+      "portfolio": 37,
+      "kovetkezo_teendo": "portfóliójelölt van; a végső kapu és PAPER naplózás még nincs igazolva"
     },
     {
       "sportag": "speed_skating",
@@ -653,7 +654,7 @@
       "statikus_szerzodes_rendben": true,
       "elo_allapot": "VAR_AKTIV_ODDSRA",
       "odds": 0,
-      "sportadat": 4,
+      "sportadat": 3,
       "ellenorzott": 0,
       "aktiv_modell": 0,
       "portfolio": 0,
