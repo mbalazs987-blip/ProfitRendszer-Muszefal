@@ -8,10 +8,11 @@
   },
   "elo_allapotok": {
     "ILLESZTES_HIANYZIK": 1,
-    "MODELL_ELO_BIZONYITOTT": 2,
+    "MODELL_ELO_BIZONYITOTT": 3,
+    "ODDS_FORRASHIBA": 1,
     "ODDS_FORRAS_BEKOETES_HIANYZIK": 30,
-    "PAPER_UTVONAL_ELO_BIZONYITOTT": 2,
-    "VAR_AKTIV_ODDSRA": 13
+    "PAPER_UTVONAL_ELO_BIZONYITOTT": 1,
+    "VAR_AKTIV_ODDSRA": 12
   },
   "sportagak": [
     {
@@ -20,13 +21,13 @@
       "modellprofil_rendben": true,
       "elszamolasi_allapot": "PAPER_ELSZAMOLHATO",
       "statikus_szerzodes_rendben": true,
-      "elo_allapot": "MODELL_ELO_BIZONYITOTT",
-      "odds": 2,
+      "elo_allapot": "PAPER_UTVONAL_ELO_BIZONYITOTT",
+      "odds": 14,
       "sportadat": 14,
-      "ellenorzott": 1,
-      "aktiv_modell": 1,
-      "portfolio": 0,
-      "kovetkezo_teendo": "élő eseményhez aktív modell készült"
+      "ellenorzott": 13,
+      "aktiv_modell": 13,
+      "portfolio": 2,
+      "kovetkezo_teendo": "az aktuális jelölt a végső kapun át a PAPER naplóba jutott; ez még nem profitbizonyítás"
     },
     {
       "sportag": "athletics",
@@ -104,13 +105,13 @@
       "modellprofil_rendben": true,
       "elszamolasi_allapot": "PAPER_ELSZAMOLHATO",
       "statikus_szerzodes_rendben": true,
-      "elo_allapot": "PAPER_UTVONAL_ELO_BIZONYITOTT",
-      "odds": 29,
-      "sportadat": 28,
-      "ellenorzott": 14,
-      "aktiv_modell": 14,
-      "portfolio": 9,
-      "kovetkezo_teendo": "az aktuális jelölt a végső kapun át a PAPER naplóba jutott; ez még nem profitbizonyítás"
+      "elo_allapot": "MODELL_ELO_BIZONYITOTT",
+      "odds": 19,
+      "sportadat": 22,
+      "ellenorzott": 8,
+      "aktiv_modell": 8,
+      "portfolio": 0,
+      "kovetkezo_teendo": "élő eseményhez aktív modell készült"
     },
     {
       "sportag": "beach_soccer",
@@ -216,13 +217,13 @@
       "modellprofil_rendben": true,
       "elszamolasi_allapot": "PAPER_ELSZAMOLHATO",
       "statikus_szerzodes_rendben": true,
-      "elo_allapot": "VAR_AKTIV_ODDSRA",
+      "elo_allapot": "ODDS_FORRASHIBA",
       "odds": 0,
       "sportadat": 0,
       "ellenorzott": 0,
       "aktiv_modell": 0,
       "portfolio": 0,
-      "kovetkezo_teendo": "jelenleg nincs aktív odds-esemény; élő bizonyítás még nem lehetséges; ingyenes odds-forrás: NINCS_JOVOBELI_ESEMENY"
+      "kovetkezo_teendo": "sikertelen adatlekérés; nem eseményhiány; ingyenes odds-forrás: FORRASHIBA"
     },
     {
       "sportag": "curling",
@@ -399,10 +400,10 @@
       "elszamolasi_allapot": "PAPER_ELSZAMOLHATO",
       "statikus_szerzodes_rendben": true,
       "elo_allapot": "MODELL_ELO_BIZONYITOTT",
-      "odds": 11,
-      "sportadat": 32,
-      "ellenorzott": 11,
-      "aktiv_modell": 11,
+      "odds": 7,
+      "sportadat": 24,
+      "ellenorzott": 7,
+      "aktiv_modell": 7,
       "portfolio": 0,
       "kovetkezo_teendo": "élő eseményhez aktív modell készült"
     },
@@ -580,13 +581,13 @@
       "modellprofil_rendben": true,
       "elszamolasi_allapot": "PAPER_ELSZAMOLHATO",
       "statikus_szerzodes_rendben": true,
-      "elo_allapot": "PAPER_UTVONAL_ELO_BIZONYITOTT",
-      "odds": 25,
+      "elo_allapot": "MODELL_ELO_BIZONYITOTT",
+      "odds": 44,
       "sportadat": 9,
-      "ellenorzott": 23,
-      "aktiv_modell": 23,
-      "portfolio": 20,
-      "kovetkezo_teendo": "az aktuális jelölt a végső kapun át a PAPER naplóba jutott; ez még nem profitbizonyítás"
+      "ellenorzott": 42,
+      "aktiv_modell": 42,
+      "portfolio": 0,
+      "kovetkezo_teendo": "élő eseményhez aktív modell készült"
     },
     {
       "sportag": "speed_skating",
