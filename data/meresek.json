@@ -4156,5 +4156,41 @@
     "megbizhatosag": 0.6937500000000001,
     "becsult_elony_szazalek": 55.832768,
     "iroda": "DraftKings"
+  },
+  {
+    "tet_id": "b7f3153ad49d318e",
+    "esemeny_id": "e2e2b8c6474a945e",
+    "sportag": "basketball",
+    "piac": "total",
+    "hazai": "Detroit Pistons",
+    "vendeg": "Brooklyn Nets",
+    "kimenetel": "Over",
+    "meresi_pont_ora": 6,
+    "adat_ideje": "2026-12-14T18:04:27.703979+00:00",
+    "esemeny_ideje": "2026-12-15T00:00:00+00:00",
+    "szorzo": 1.9345794392523366,
+    "becsult_esely": 0.720149,
+    "piaci_esely": 0.4935039625828245,
+    "megbizhatosag": 0.6937500000000001,
+    "becsult_elony_szazalek": 39.318545,
+    "iroda": "DraftKings"
+  },
+  {
+    "tet_id": "8e08c6fcaecc8ba7",
+    "esemeny_id": "e8daafffe857d823",
+    "sportag": "basketball",
+    "piac": "total",
+    "hazai": "Boston Celtics",
+    "vendeg": "Washington Wizards",
+    "kimenetel": "Over",
+    "meresi_pont_ora": 6,
+    "adat_ideje": "2026-12-14T18:04:27.703979+00:00",
+    "esemeny_ideje": "2026-12-15T00:30:00+00:00",
+    "szorzo": 1.9433962264150944,
+    "becsult_esely": 0.720149,
+    "piaci_esely": 0.49133599029630914,
+    "megbizhatosag": 0.6937500000000001,
+    "becsult_elony_szazalek": 39.953485,
+    "iroda": "DraftKings"
   }
 ]
