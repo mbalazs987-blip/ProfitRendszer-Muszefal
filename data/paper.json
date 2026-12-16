@@ -11334,5 +11334,63 @@
     "szorzo_elony_szazalek": 0.0,
     "modell_verzio": "sportmodell-2.14-basketball-score-frozen-v1",
     "aktualis_modellkorszak": false
+  },
+  {
+    "id": "ff2dd173a6f8ad57",
+    "esemeny_id": "f4a8a6d4f02b07df",
+    "sportag": "soccer",
+    "piac": "moneyline",
+    "hazai": "AFC Bournemouth",
+    "vendeg": "Coventry City",
+    "resztvevok": [
+      "AFC Bournemouth",
+      "Coventry City"
+    ],
+    "kimenetel": "Coventry City",
+    "szorzo": 8.0,
+    "tet_szazalek": 0.02,
+    "tet_osszeg": 2.0,
+    "statusz": "NYITOTT",
+    "eredmeny": null,
+    "nyereseg_veszteseg": 0.0,
+    "dontesi_ido": "2026-12-16T19:28:39.061810+00:00",
+    "esemeny_ideje": "2026-12-19T15:00:00+00:00",
+    "iroda": "DraftKings",
+    "becsult_esely": 0.270345,
+    "piaci_esely": 0.11981100236247046,
+    "varhato_ertek_szazalek": 116.276,
+    "megbizhatosag": 0.6937500000000001,
+    "szorzo_elony_szazalek": 0.0,
+    "modell_verzio": "sportmodell-3.3-soccer-trained-frozen-v1",
+    "aktualis_modellkorszak": false
+  },
+  {
+    "id": "d28e7d94b0ccfe4d",
+    "esemeny_id": "43e3338cdd88db05",
+    "sportag": "soccer",
+    "piac": "moneyline",
+    "hazai": "Manchester City",
+    "vendeg": "Hull City",
+    "resztvevok": [
+      "Manchester City",
+      "Hull City"
+    ],
+    "kimenetel": "Hull City",
+    "szorzo": 10.0,
+    "tet_szazalek": 0.006615313124999994,
+    "tet_osszeg": 0.6615,
+    "statusz": "NYITOTT",
+    "eredmeny": null,
+    "nyereseg_veszteseg": 0.0,
+    "dontesi_ido": "2026-12-16T19:28:39.061810+00:00",
+    "esemeny_ideje": "2026-12-19T15:00:00+00:00",
+    "iroda": "DraftKings",
+    "becsult_esely": 0.27656,
+    "piaci_esely": 0.09502262443438914,
+    "varhato_ertek_szazalek": 176.56,
+    "megbizhatosag": 0.6937500000000001,
+    "szorzo_elony_szazalek": 0.0,
+    "modell_verzio": "sportmodell-3.3-soccer-trained-frozen-v1",
+    "aktualis_modellkorszak": false
   }
 ]
