@@ -7,11 +7,11 @@
     "VERSENY_ADAPTER_KESZ_ELO_BIZONYITASRA_VAR": 14
   },
   "elo_allapotok": {
-    "MODELL_ELO_BIZONYITOTT": 1,
-    "ODDS_FORRASHIBA": 1,
-    "ODDS_FORRAS_BEKOETES_HIANYZIK": 30,
+    "MODELL_ELO_BIZONYITOTT": 2,
+    "ODDS_FORRAS_BEKOETES_HIANYZIK": 28,
     "PAPER_UTVONAL_ELO_BIZONYITOTT": 2,
-    "VAR_AKTIV_ODDSRA": 14
+    "SPORTADAT_HIANYZIK": 1,
+    "VAR_AKTIV_ODDSRA": 15
   },
   "sportagak": [
     {
@@ -20,13 +20,13 @@
       "modellprofil_rendben": true,
       "elszamolasi_allapot": "PAPER_ELSZAMOLHATO",
       "statikus_szerzodes_rendben": true,
-      "elo_allapot": "PAPER_UTVONAL_ELO_BIZONYITOTT",
-      "odds": 4,
+      "elo_allapot": "MODELL_ELO_BIZONYITOTT",
+      "odds": 10,
       "sportadat": 1,
       "ellenorzott": 1,
       "aktiv_modell": 1,
-      "portfolio": 1,
-      "kovetkezo_teendo": "az aktuális jelölt a végső kapun át a PAPER naplóba jutott; ez még nem profitbizonyítás"
+      "portfolio": 0,
+      "kovetkezo_teendo": "élő eseményhez aktív modell készült"
     },
     {
       "sportag": "athletics",
@@ -40,7 +40,7 @@
       "ellenorzott": 0,
       "aktiv_modell": 0,
       "portfolio": 0,
-      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: NINCS_REGISZTRALT_INGYENES_ODDS_UT"
+      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: PROVIDER_NEM_KINAL_SPORTAGAT"
     },
     {
       "sportag": "australian_rules",
@@ -68,7 +68,7 @@
       "ellenorzott": 0,
       "aktiv_modell": 0,
       "portfolio": 0,
-      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: NINCS_REGISZTRALT_INGYENES_ODDS_UT"
+      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: PROVIDER_NEM_KINAL_SPORTAGAT"
     },
     {
       "sportag": "bandy",
@@ -82,7 +82,7 @@
       "ellenorzott": 0,
       "aktiv_modell": 0,
       "portfolio": 0,
-      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: NINCS_REGISZTRALT_INGYENES_ODDS_UT"
+      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: PROVIDER_NEM_KINAL_SPORTAGAT"
     },
     {
       "sportag": "baseball",
@@ -105,11 +105,11 @@
       "elszamolasi_allapot": "PAPER_ELSZAMOLHATO",
       "statikus_szerzodes_rendben": true,
       "elo_allapot": "PAPER_UTVONAL_ELO_BIZONYITOTT",
-      "odds": 7,
+      "odds": 108,
       "sportadat": 30,
-      "ellenorzott": 2,
-      "aktiv_modell": 2,
-      "portfolio": 2,
+      "ellenorzott": 6,
+      "aktiv_modell": 6,
+      "portfolio": 4,
       "kovetkezo_teendo": "az aktuális jelölt a végső kapun át a PAPER naplóba jutott; ez még nem profitbizonyítás"
     },
     {
@@ -124,7 +124,7 @@
       "ellenorzott": 0,
       "aktiv_modell": 0,
       "portfolio": 0,
-      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: NINCS_REGISZTRALT_INGYENES_ODDS_UT"
+      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: PROVIDER_NEM_KINAL_SPORTAGAT"
     },
     {
       "sportag": "beach_volleyball",
@@ -138,7 +138,7 @@
       "ellenorzott": 0,
       "aktiv_modell": 0,
       "portfolio": 0,
-      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: NINCS_REGISZTRALT_INGYENES_ODDS_UT"
+      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: PROVIDER_NEM_KINAL_SPORTAGAT"
     },
     {
       "sportag": "biathlon",
@@ -152,7 +152,7 @@
       "ellenorzott": 0,
       "aktiv_modell": 0,
       "portfolio": 0,
-      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: NINCS_REGISZTRALT_INGYENES_ODDS_UT"
+      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: PROVIDER_NEM_KINAL_SPORTAGAT"
     },
     {
       "sportag": "bowling",
@@ -166,7 +166,7 @@
       "ellenorzott": 0,
       "aktiv_modell": 0,
       "portfolio": 0,
-      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: NINCS_REGISZTRALT_INGYENES_ODDS_UT"
+      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: PROVIDER_NEM_KINAL_SPORTAGAT"
     },
     {
       "sportag": "bowls",
@@ -180,7 +180,7 @@
       "ellenorzott": 0,
       "aktiv_modell": 0,
       "portfolio": 0,
-      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: NINCS_REGISZTRALT_INGYENES_ODDS_UT"
+      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: PROVIDER_NEM_KINAL_SPORTAGAT"
     },
     {
       "sportag": "boxing",
@@ -188,13 +188,13 @@
       "modellprofil_rendben": true,
       "elszamolasi_allapot": "PAPER_ELSZAMOLHATO",
       "statikus_szerzodes_rendben": true,
-      "elo_allapot": "ODDS_FORRAS_BEKOETES_HIANYZIK",
+      "elo_allapot": "VAR_AKTIV_ODDSRA",
       "odds": 0,
       "sportadat": 0,
       "ellenorzott": 0,
       "aktiv_modell": 0,
       "portfolio": 0,
-      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: NINCS_REGISZTRALT_INGYENES_ODDS_UT"
+      "kovetkezo_teendo": "jelenleg nincs aktív odds-esemény; élő bizonyítás még nem lehetséges; ingyenes odds-forrás: NINCS_KOZOLT_AR"
     },
     {
       "sportag": "chess",
@@ -208,7 +208,7 @@
       "ellenorzott": 0,
       "aktiv_modell": 0,
       "portfolio": 0,
-      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: NINCS_REGISZTRALT_INGYENES_ODDS_UT"
+      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: PROVIDER_NEM_KINAL_SPORTAGAT"
     },
     {
       "sportag": "cricket",
@@ -216,13 +216,13 @@
       "modellprofil_rendben": true,
       "elszamolasi_allapot": "PAPER_ELSZAMOLHATO",
       "statikus_szerzodes_rendben": true,
-      "elo_allapot": "ODDS_FORRASHIBA",
-      "odds": 0,
+      "elo_allapot": "SPORTADAT_HIANYZIK",
+      "odds": 5,
       "sportadat": 0,
       "ellenorzott": 0,
       "aktiv_modell": 0,
       "portfolio": 0,
-      "kovetkezo_teendo": "sikertelen adatlekérés; nem eseményhiány; ingyenes odds-forrás: FORRASHIBA"
+      "kovetkezo_teendo": "odds-független sportadat út létezik-e/történeti lefedettség hiányzik-e diagnosztizálandó"
     },
     {
       "sportag": "curling",
@@ -236,7 +236,7 @@
       "ellenorzott": 0,
       "aktiv_modell": 0,
       "portfolio": 0,
-      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: NINCS_REGISZTRALT_INGYENES_ODDS_UT"
+      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: PROVIDER_NEM_KINAL_SPORTAGAT"
     },
     {
       "sportag": "cycling",
@@ -250,7 +250,7 @@
       "ellenorzott": 0,
       "aktiv_modell": 0,
       "portfolio": 0,
-      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: NINCS_REGISZTRALT_INGYENES_ODDS_UT"
+      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: PROVIDER_NEM_KINAL_SPORTAGAT"
     },
     {
       "sportag": "darts",
@@ -264,7 +264,7 @@
       "ellenorzott": 0,
       "aktiv_modell": 0,
       "portfolio": 0,
-      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: NINCS_REGISZTRALT_INGYENES_ODDS_UT"
+      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: PROVIDER_NEM_KINAL_SPORTAGAT"
     },
     {
       "sportag": "esports",
@@ -278,7 +278,7 @@
       "ellenorzott": 0,
       "aktiv_modell": 0,
       "portfolio": 0,
-      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: NINCS_REGISZTRALT_INGYENES_ODDS_UT"
+      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: PROVIDER_NEM_KINAL_SPORTAGAT"
     },
     {
       "sportag": "field_hockey",
@@ -306,7 +306,7 @@
       "ellenorzott": 0,
       "aktiv_modell": 0,
       "portfolio": 0,
-      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: NINCS_REGISZTRALT_INGYENES_ODDS_UT"
+      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: PROVIDER_NEM_KINAL_SPORTAGAT"
     },
     {
       "sportag": "formula_1",
@@ -334,7 +334,7 @@
       "ellenorzott": 0,
       "aktiv_modell": 0,
       "portfolio": 0,
-      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: NINCS_REGISZTRALT_INGYENES_ODDS_UT"
+      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: PROVIDER_NEM_KINAL_SPORTAGAT"
     },
     {
       "sportag": "gaelic_football",
@@ -348,7 +348,7 @@
       "ellenorzott": 0,
       "aktiv_modell": 0,
       "portfolio": 0,
-      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: NINCS_REGISZTRALT_INGYENES_ODDS_UT"
+      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: PROVIDER_NEM_KINAL_SPORTAGAT"
     },
     {
       "sportag": "golf",
@@ -376,7 +376,7 @@
       "ellenorzott": 0,
       "aktiv_modell": 0,
       "portfolio": 0,
-      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: NINCS_REGISZTRALT_INGYENES_ODDS_UT"
+      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: PROVIDER_NEM_KINAL_SPORTAGAT"
     },
     {
       "sportag": "handball",
@@ -384,13 +384,13 @@
       "modellprofil_rendben": true,
       "elszamolasi_allapot": "PAPER_ELSZAMOLHATO",
       "statikus_szerzodes_rendben": true,
-      "elo_allapot": "ODDS_FORRAS_BEKOETES_HIANYZIK",
+      "elo_allapot": "VAR_AKTIV_ODDSRA",
       "odds": 0,
       "sportadat": 0,
       "ellenorzott": 0,
       "aktiv_modell": 0,
       "portfolio": 0,
-      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: NINCS_REGISZTRALT_INGYENES_ODDS_UT"
+      "kovetkezo_teendo": "jelenleg nincs aktív odds-esemény; élő bizonyítás még nem lehetséges; ingyenes odds-forrás: NINCS_KOZOLT_AR"
     },
     {
       "sportag": "hockey",
@@ -399,10 +399,10 @@
       "elszamolasi_allapot": "PAPER_ELSZAMOLHATO",
       "statikus_szerzodes_rendben": true,
       "elo_allapot": "MODELL_ELO_BIZONYITOTT",
-      "odds": 11,
+      "odds": 69,
       "sportadat": 31,
-      "ellenorzott": 11,
-      "aktiv_modell": 11,
+      "ellenorzott": 15,
+      "aktiv_modell": 15,
       "portfolio": 0,
       "kovetkezo_teendo": "élő eseményhez aktív modell készült"
     },
@@ -418,7 +418,7 @@
       "ellenorzott": 0,
       "aktiv_modell": 0,
       "portfolio": 0,
-      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: NINCS_REGISZTRALT_INGYENES_ODDS_UT"
+      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: PROVIDER_NEM_KINAL_SPORTAGAT"
     },
     {
       "sportag": "hurling",
@@ -432,7 +432,7 @@
       "ellenorzott": 0,
       "aktiv_modell": 0,
       "portfolio": 0,
-      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: NINCS_REGISZTRALT_INGYENES_ODDS_UT"
+      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: PROVIDER_NEM_KINAL_SPORTAGAT"
     },
     {
       "sportag": "kickboxing",
@@ -446,7 +446,7 @@
       "ellenorzott": 0,
       "aktiv_modell": 0,
       "portfolio": 0,
-      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: NINCS_REGISZTRALT_INGYENES_ODDS_UT"
+      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: PROVIDER_NEM_KINAL_SPORTAGAT"
     },
     {
       "sportag": "lacrosse",
@@ -488,7 +488,7 @@
       "ellenorzott": 0,
       "aktiv_modell": 0,
       "portfolio": 0,
-      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: NINCS_REGISZTRALT_INGYENES_ODDS_UT"
+      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: PROVIDER_NEM_KINAL_SPORTAGAT"
     },
     {
       "sportag": "motorsport",
@@ -544,7 +544,7 @@
       "ellenorzott": 0,
       "aktiv_modell": 0,
       "portfolio": 0,
-      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: NINCS_REGISZTRALT_INGYENES_ODDS_UT"
+      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: PROVIDER_NEM_KINAL_SPORTAGAT"
     },
     {
       "sportag": "skiing",
@@ -558,7 +558,7 @@
       "ellenorzott": 0,
       "aktiv_modell": 0,
       "portfolio": 0,
-      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: NINCS_REGISZTRALT_INGYENES_ODDS_UT"
+      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: PROVIDER_NEM_KINAL_SPORTAGAT"
     },
     {
       "sportag": "snooker",
@@ -572,7 +572,7 @@
       "ellenorzott": 0,
       "aktiv_modell": 0,
       "portfolio": 0,
-      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: NINCS_REGISZTRALT_INGYENES_ODDS_UT"
+      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: PROVIDER_NEM_KINAL_SPORTAGAT"
     },
     {
       "sportag": "soccer",
@@ -580,13 +580,13 @@
       "modellprofil_rendben": true,
       "elszamolasi_allapot": "PAPER_ELSZAMOLHATO",
       "statikus_szerzodes_rendben": true,
-      "elo_allapot": "VAR_AKTIV_ODDSRA",
-      "odds": 0,
+      "elo_allapot": "PAPER_UTVONAL_ELO_BIZONYITOTT",
+      "odds": 76,
       "sportadat": 0,
-      "ellenorzott": 0,
-      "aktiv_modell": 0,
-      "portfolio": 0,
-      "kovetkezo_teendo": "jelenleg nincs aktív odds-esemény; élő bizonyítás még nem lehetséges; ingyenes odds-forrás: NINCS_JOVOBELI_ESEMENY"
+      "ellenorzott": 3,
+      "aktiv_modell": 3,
+      "portfolio": 3,
+      "kovetkezo_teendo": "az aktuális jelölt a végső kapun át a PAPER naplóba jutott; ez még nem profitbizonyítás"
     },
     {
       "sportag": "speed_skating",
@@ -600,7 +600,7 @@
       "ellenorzott": 0,
       "aktiv_modell": 0,
       "portfolio": 0,
-      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: NINCS_REGISZTRALT_INGYENES_ODDS_UT"
+      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: PROVIDER_NEM_KINAL_SPORTAGAT"
     },
     {
       "sportag": "squash",
@@ -614,7 +614,7 @@
       "ellenorzott": 0,
       "aktiv_modell": 0,
       "portfolio": 0,
-      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: NINCS_REGISZTRALT_INGYENES_ODDS_UT"
+      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: PROVIDER_NEM_KINAL_SPORTAGAT"
     },
     {
       "sportag": "swimming",
@@ -628,7 +628,7 @@
       "ellenorzott": 0,
       "aktiv_modell": 0,
       "portfolio": 0,
-      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: NINCS_REGISZTRALT_INGYENES_ODDS_UT"
+      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: PROVIDER_NEM_KINAL_SPORTAGAT"
     },
     {
       "sportag": "table_tennis",
@@ -642,7 +642,7 @@
       "ellenorzott": 0,
       "aktiv_modell": 0,
       "portfolio": 0,
-      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: NINCS_REGISZTRALT_INGYENES_ODDS_UT"
+      "kovetkezo_teendo": "a jelenlegi források nem fedik a sportágat; új odds-provider szükséges; ingyenes odds-forrás: PROVIDER_NEM_KINAL_SPORTAGAT"
     },
     {
       "sportag": "tennis",
@@ -652,7 +652,7 @@
       "statikus_szerzodes_rendben": true,
       "elo_allapot": "VAR_AKTIV_ODDSRA",
       "odds": 0,
-      "sportadat": 4,
+      "sportadat": 6,
       "ellenorzott": 0,
       "aktiv_modell": 0,
       "portfolio": 0,
