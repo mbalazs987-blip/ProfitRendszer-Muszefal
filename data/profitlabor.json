@@ -1,16 +1,16 @@
 {
   "teljes": {
-    "tetek": 378,
-    "nyert": 144,
+    "tetek": 380,
+    "nyert": 146,
     "vesztett": 234,
     "visszajar": 0,
-    "megforgatott_toke": 698.4963,
-    "nyereseg_veszteseg": 28.12,
-    "megterules_szazalek": 4.0258,
-    "talalati_arany_szazalek": 38.0952,
-    "atlag_szorzo": 3.6329,
+    "megforgatott_toke": 702.2858,
+    "nyereseg_veszteseg": 31.5634,
+    "megterules_szazalek": 4.4944,
+    "talalati_arany_szazalek": 38.4211,
+    "atlag_szorzo": 3.6238,
     "max_visszaeses": 47.0132,
-    "brier_pontszam": 0.231571
+    "brier_pontszam": 0.231179
   },
   "teljes_torteneti": {
     "tetek": null,
@@ -59,17 +59,17 @@
       "brier_pontszam": 0.242362
     },
     "basketball": {
-      "tetek": 142,
-      "nyert": 71,
+      "tetek": 144,
+      "nyert": 73,
       "vesztett": 71,
       "visszajar": 0,
-      "megforgatott_toke": 253.7209,
-      "nyereseg_veszteseg": 37.1696,
-      "megterules_szazalek": 14.6498,
-      "talalati_arany_szazalek": 50.0,
-      "atlag_szorzo": 2.8024,
+      "megforgatott_toke": 257.5104,
+      "nyereseg_veszteseg": 40.613,
+      "megterules_szazalek": 15.7714,
+      "talalati_arany_szazalek": 50.6944,
+      "atlag_szorzo": 2.79,
       "max_visszaeses": 29.0639,
-      "brier_pontszam": 0.240336
+      "brier_pontszam": 0.23918
     },
     "lacrosse": {
       "tetek": 1,
@@ -139,21 +139,21 @@
   },
   "uj_modell_bizonyitasi_minta": {
     "teljes": {
-      "tetek": 184,
-      "nyert": 78,
+      "tetek": 186,
+      "nyert": 80,
       "vesztett": 106,
       "visszajar": 0,
-      "megforgatott_toke": 329.7829,
-      "nyereseg_veszteseg": 45.186,
-      "megterules_szazalek": 13.7017,
-      "talalati_arany_szazalek": 42.3913
+      "megforgatott_toke": 333.5724,
+      "nyereseg_veszteseg": 48.6294,
+      "megterules_szazalek": 14.5784,
+      "talalati_arany_szazalek": 43.0108
     },
     "sportag_szerint": {
       "american_football": {
         "tetek": 32
       },
       "basketball": {
-        "tetek": 85
+        "tetek": 87
       },
       "mma": {
         "tetek": 2
