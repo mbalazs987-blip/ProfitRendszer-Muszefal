@@ -11537,5 +11537,63 @@
     "szorzo_elony_szazalek": 0.0,
     "modell_verzio": "sportmodell-3.3-basketball-trained-frozen-v1",
     "aktualis_modellkorszak": false
+  },
+  {
+    "id": "1fe239d3d51080da",
+    "esemeny_id": "673cdb4cc39c1f17",
+    "sportag": "american_football",
+    "piac": "moneyline",
+    "hazai": "New York Giants",
+    "vendeg": "Cleveland Browns",
+    "resztvevok": [
+      "New York Giants",
+      "Cleveland Browns"
+    ],
+    "kimenetel": "Cleveland Browns",
+    "szorzo": 2.26,
+    "tet_szazalek": 0.02,
+    "tet_osszeg": 2.0,
+    "statusz": "NYITOTT",
+    "eredmeny": null,
+    "nyereseg_veszteseg": 0.0,
+    "dontesi_ido": "2026-12-17T21:36:09.742878+00:00",
+    "esemeny_ideje": "2026-12-20T18:00:00+00:00",
+    "iroda": "DraftKings",
+    "becsult_esely": 0.559963,
+    "piaci_esely": 0.4244482173174872,
+    "varhato_ertek_szazalek": 26.551638,
+    "megbizhatosag": 0.6937500000000001,
+    "szorzo_elony_szazalek": 0.0,
+    "modell_verzio": "sportmodell-3.3-american_football-retrospektiv-frozen-v1",
+    "aktualis_modellkorszak": false
+  },
+  {
+    "id": "65ced60697d4ee39",
+    "esemeny_id": "20592b61c32e35a8",
+    "sportag": "basketball",
+    "piac": "total",
+    "hazai": "Charlotte Hornets",
+    "vendeg": "Oklahoma City Thunder",
+    "resztvevok": [
+      "Charlotte Hornets",
+      "Oklahoma City Thunder"
+    ],
+    "kimenetel": "Over",
+    "szorzo": 1.925925925925926,
+    "tet_szazalek": 0.02,
+    "tet_osszeg": 2.0,
+    "statusz": "NYITOTT",
+    "eredmeny": null,
+    "nyereseg_veszteseg": 0.0,
+    "dontesi_ido": "2026-12-17T21:36:09.745066+00:00",
+    "esemeny_ideje": "2026-12-19T00:00:00+00:00",
+    "iroda": "DraftKings",
+    "becsult_esely": 0.707746,
+    "piaci_esely": 0.4956702459300312,
+    "varhato_ertek_szazalek": 36.306637,
+    "megbizhatosag": 0.6937500000000001,
+    "szorzo_elony_szazalek": 0.0,
+    "modell_verzio": "sportmodell-2.14-basketball-score-frozen-v1",
+    "aktualis_modellkorszak": false
   }
 ]
