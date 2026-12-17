@@ -11137,12 +11137,9 @@
     "esemeny_id": "679e5e5e6e4f4cf5",
     "sportag": "basketball",
     "piac": "total",
-    "hazai": "Boston Celtics",
-    "vendeg": "Washington Wizards",
-    "resztvevok": [
-      "Boston Celtics",
-      "Washington Wizards"
-    ],
+    "hazai": null,
+    "vendeg": null,
+    "resztvevok": null,
     "kimenetel": "Over",
     "szorzo": 1.9433962264150944,
     "tet_szazalek": 0.02,
@@ -11166,12 +11163,9 @@
     "esemeny_id": "3c8099016c3ace8f",
     "sportag": "basketball",
     "piac": "total",
-    "hazai": "Charlotte Hornets",
-    "vendeg": "LA Clippers",
-    "resztvevok": [
-      "Charlotte Hornets",
-      "LA Clippers"
-    ],
+    "hazai": null,
+    "vendeg": null,
+    "resztvevok": null,
     "kimenetel": "Over",
     "szorzo": 1.900900900900901,
     "tet_szazalek": 0.02,
@@ -11195,12 +11189,9 @@
     "esemeny_id": "20f0633763c91bef",
     "sportag": "basketball",
     "piac": "total",
-    "hazai": "Detroit Pistons",
-    "vendeg": "Phoenix Suns",
-    "resztvevok": [
-      "Detroit Pistons",
-      "Phoenix Suns"
-    ],
+    "hazai": null,
+    "vendeg": null,
+    "resztvevok": null,
     "kimenetel": "Over",
     "szorzo": 1.8771929824561404,
     "tet_szazalek": 0.0021051295624999883,
@@ -11282,12 +11273,9 @@
     "esemeny_id": "e1eac35433811f94",
     "sportag": "basketball",
     "piac": "total",
-    "hazai": "Orlando Magic",
-    "vendeg": "Cleveland Cavaliers",
-    "resztvevok": [
-      "Orlando Magic",
-      "Cleveland Cavaliers"
-    ],
+    "hazai": null,
+    "vendeg": null,
+    "resztvevok": null,
     "kimenetel": "Over",
     "szorzo": 1.9523809523809523,
     "tet_szazalek": 0.02,
@@ -11311,12 +11299,9 @@
     "esemeny_id": "8316ffdd2b6d2a43",
     "sportag": "basketball",
     "piac": "total",
-    "hazai": "Chicago Bulls",
-    "vendeg": "Utah Jazz",
-    "resztvevok": [
-      "Chicago Bulls",
-      "Utah Jazz"
-    ],
+    "hazai": null,
+    "vendeg": null,
+    "resztvevok": null,
     "kimenetel": "Under",
     "szorzo": 1.925925925925926,
     "tet_szazalek": 0.017894870437500016,
@@ -11391,6 +11376,35 @@
     "megbizhatosag": 0.6937500000000001,
     "szorzo_elony_szazalek": 0.0,
     "modell_verzio": "sportmodell-3.3-soccer-trained-frozen-v1",
+    "aktualis_modellkorszak": false
+  },
+  {
+    "id": "f86b3eb5b077aadb",
+    "esemeny_id": "e6bf999e6717252e",
+    "sportag": "american_football",
+    "piac": "moneyline",
+    "hazai": "Philadelphia Eagles",
+    "vendeg": "Seattle Seahawks",
+    "resztvevok": [
+      "Philadelphia Eagles",
+      "Seattle Seahawks"
+    ],
+    "kimenetel": "Philadelphia Eagles",
+    "szorzo": 5.66,
+    "tet_szazalek": 0.02,
+    "tet_osszeg": 2.0,
+    "statusz": "NYITOTT",
+    "eredmeny": null,
+    "nyereseg_veszteseg": 0.0,
+    "dontesi_ido": "2026-12-17T01:33:31.444436+00:00",
+    "esemeny_ideje": "2026-12-19T22:00:00+00:00",
+    "iroda": "DraftKings",
+    "becsult_esely": 0.332425,
+    "piaci_esely": 0.16963139556207593,
+    "varhato_ertek_szazalek": 88.15255,
+    "megbizhatosag": 0.6937500000000001,
+    "szorzo_elony_szazalek": 0.0,
+    "modell_verzio": "sportmodell-3.3-american_football-retrospektiv-frozen-v1",
     "aktualis_modellkorszak": false
   }
 ]
