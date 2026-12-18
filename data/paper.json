@@ -11427,12 +11427,9 @@
     "esemeny_id": "2738fe5b154affb6",
     "sportag": "basketball",
     "piac": "moneyline",
-    "hazai": "Philadelphia 76ers",
-    "vendeg": "Dallas Mavericks",
-    "resztvevok": [
-      "Philadelphia 76ers",
-      "Dallas Mavericks"
-    ],
+    "hazai": null,
+    "vendeg": null,
+    "resztvevok": null,
     "kimenetel": "Dallas Mavericks",
     "szorzo": 3.43,
     "tet_szazalek": 0.02,
@@ -11514,12 +11511,9 @@
     "esemeny_id": "21a62a6003071bac",
     "sportag": "basketball",
     "piac": "moneyline",
-    "hazai": "Indiana Pacers",
-    "vendeg": "Portland Trail Blazers",
-    "resztvevok": [
-      "Indiana Pacers",
-      "Portland Trail Blazers"
-    ],
+    "hazai": null,
+    "vendeg": null,
+    "resztvevok": null,
     "kimenetel": "Portland Trail Blazers",
     "szorzo": 1.7751937984496124,
     "tet_szazalek": 0.02,
