@@ -11398,12 +11398,9 @@
     "esemeny_id": "e6bf999e6717252e",
     "sportag": "american_football",
     "piac": "moneyline",
-    "hazai": "Philadelphia Eagles",
-    "vendeg": "Seattle Seahawks",
-    "resztvevok": [
-      "Philadelphia Eagles",
-      "Seattle Seahawks"
-    ],
+    "hazai": null,
+    "vendeg": null,
+    "resztvevok": null,
     "kimenetel": "Philadelphia Eagles",
     "szorzo": 5.66,
     "tet_szazalek": 0.02,
