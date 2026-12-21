@@ -42,8 +42,8 @@
   "aktualis_integritas_hibas_lezart_tetek": 0,
   "szamlalo_egyezik": true,
   "integritas_ok": true,
-  "frissitve": "2026-12-21T08:20:42.813823+00:00",
-  "kanonikus_statusz_frissitve": "2026-12-21T03:46:57.312555+00:00",
+  "frissitve": "2026-12-21T11:33:43.126316+00:00",
+  "kanonikus_statusz_frissitve": "2026-12-21T11:00:00.137895+00:00",
   "uzemmod": "PAPER VALIDÁCIÓ",
   "allapot": "MINTAGYŰJTÉS",
   "minta_tipus": "AKTUÁLIS MODELLKORSZAK",
@@ -53,6 +53,6 @@
     "forraskod_modositas_javasolt": false,
     "automatikus_forraskod_atiras": false,
     "jovahagyas_szukseges": false,
-    "frissitve": "2026-12-21T03:46:55.647795+00:00"
+    "frissitve": "2026-12-21T10:59:58.457671+00:00"
   }
 }
