@@ -1,5 +1,5 @@
 {
-  "frissitve": "2026-12-23T14:39:48.893779+00:00",
+  "frissitve": "2026-12-23T20:50:51.728543+00:00",
   "integritas_ok": true,
   "szamlalo_egyezik": true,
   "duplikalt_sorok": 0,
@@ -9,14 +9,14 @@
   "registry_sportag_db": 48,
   "statikus_sportag_ok": 48,
   "elo_allapotok": {
-    "ILLESZTES_HIANYZIK": 2,
-    "MODELLBEMENET_KAPUN_ELAKADT": 2,
-    "MODELL_ELO_BIZONYITOTT": 2,
+    "ILLESZTES_HIANYZIK": 1,
+    "MODELLBEMENET_KAPUN_ELAKADT": 1,
+    "MODELL_ELO_BIZONYITOTT": 3,
     "ODDS_FORRAS_BEKOETES_HIANYZIK": 28,
     "SPORTADAT_HIANYZIK": 1,
-    "VAR_AKTIV_ODDSRA": 13
+    "VAR_AKTIV_ODDSRA": 14
   },
-  "kanonikus_statusz_frissitve": "2026-12-23T12:16:53.907831+00:00",
+  "kanonikus_statusz_frissitve": "2026-12-23T19:43:40.493782+00:00",
   "aktualis_modellkorszak_lezart": 213,
   "torteneti_lezart": 407
 }
