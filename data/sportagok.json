@@ -398,7 +398,7 @@
       "elszamolasi_allapot": "PAPER_ELSZAMOLHATO",
       "statikus_szerzodes_rendben": true,
       "elo_allapot": "MODELL_ELO_BIZONYITOTT",
-      "odds": 52,
+      "odds": 54,
       "sportadat": 25,
       "ellenorzott": 11,
       "aktiv_modell": 11,
