@@ -4192,5 +4192,23 @@
     "megbizhatosag": 0.6937500000000001,
     "becsult_elony_szazalek": 39.953485,
     "iroda": "DraftKings"
+  },
+  {
+    "tet_id": "6d785dcfd40e9a0f",
+    "esemeny_id": "be74d4316913351f",
+    "sportag": "cricket",
+    "piac": "moneyline",
+    "hazai": "Melbourne Renegades",
+    "vendeg": "Sydney Sixers",
+    "kimenetel": "Melbourne Renegades",
+    "meresi_pont_ora": 72,
+    "adat_ideje": "2026-12-29T05:39:16+00:00",
+    "esemeny_ideje": "2027-01-01T05:00:00+00:00",
+    "szorzo": 2.35,
+    "becsult_esely": 0.512932,
+    "piaci_esely": 0.4267199612403101,
+    "megbizhatosag": 0.9893581016731037,
+    "becsult_elony_szazalek": 20.53902,
+    "iroda": "Neds"
   }
 ]
