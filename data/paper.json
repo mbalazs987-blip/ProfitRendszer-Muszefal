@@ -11856,5 +11856,34 @@
     "szorzo_elony_szazalek": 0.0,
     "modell_verzio": "sportmodell-2.14-basketball-score-frozen-v1",
     "aktualis_modellkorszak": false
+  },
+  {
+    "id": "6d785dcfd40e9a0f",
+    "esemeny_id": "be74d4316913351f",
+    "sportag": "cricket",
+    "piac": "moneyline",
+    "hazai": "Melbourne Renegades",
+    "vendeg": "Sydney Sixers",
+    "resztvevok": [
+      "Melbourne Renegades",
+      "Sydney Sixers"
+    ],
+    "kimenetel": "Melbourne Renegades",
+    "szorzo": 2.35,
+    "tet_szazalek": 0.02,
+    "tet_osszeg": 2.0,
+    "statusz": "NYITOTT",
+    "eredmeny": null,
+    "nyereseg_veszteseg": 0.0,
+    "dontesi_ido": "2026-12-29T07:02:31.977231+00:00",
+    "esemeny_ideje": "2027-01-01T05:00:00+00:00",
+    "iroda": "Neds",
+    "becsult_esely": 0.512932,
+    "piaci_esely": 0.4267199612403101,
+    "varhato_ertek_szazalek": 20.53902,
+    "megbizhatosag": 0.9893581016731037,
+    "szorzo_elony_szazalek": 6.818182,
+    "modell_verzio": "sportmodell-2.8-team-strength-coverage-shrink",
+    "aktualis_modellkorszak": true
   }
 ]
