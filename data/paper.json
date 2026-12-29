@@ -11885,5 +11885,34 @@
     "szorzo_elony_szazalek": 6.818182,
     "modell_verzio": "sportmodell-2.8-team-strength-coverage-shrink",
     "aktualis_modellkorszak": true
+  },
+  {
+    "id": "26f5cefc4c3cfb98",
+    "esemeny_id": "56130b41b6cdaa70",
+    "sportag": "cricket",
+    "piac": "moneyline",
+    "hazai": "Brisbane Heat",
+    "vendeg": "Hobart Hurricanes",
+    "resztvevok": [
+      "Brisbane Heat",
+      "Hobart Hurricanes"
+    ],
+    "kimenetel": "Hobart Hurricanes",
+    "szorzo": 2.12,
+    "tet_szazalek": 0.01007092750000002,
+    "tet_osszeg": 1.0071,
+    "statusz": "NYITOTT",
+    "eredmeny": null,
+    "nyereseg_veszteseg": 0.0,
+    "dontesi_ido": "2026-12-29T15:32:48.029617+00:00",
+    "esemeny_ideje": "2027-01-01T08:15:00+00:00",
+    "iroda": "PlayUp",
+    "becsult_esely": 0.50038,
+    "piaci_esely": 0.4516971279373368,
+    "varhato_ertek_szazalek": 6.08056,
+    "megbizhatosag": 0.995612517806304,
+    "szorzo_elony_szazalek": 0.952381,
+    "modell_verzio": "sportmodell-2.8-team-strength-coverage-shrink",
+    "aktualis_modellkorszak": true
   }
 ]
