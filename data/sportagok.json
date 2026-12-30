@@ -7,7 +7,8 @@
     "VERSENY_ADAPTER_KESZ_ELO_BIZONYITASRA_VAR": 14
   },
   "elo_allapotok": {
-    "MODELL_ELO_BIZONYITOTT": 5,
+    "MODELLBEMENET_KAPUN_ELAKADT": 1,
+    "MODELL_ELO_BIZONYITOTT": 4,
     "ODDS_FORRAS_BEKOETES_HIANYZIK": 28,
     "SPORTADAT_HIANYZIK": 1,
     "VAR_AKTIV_ODDSRA": 14
@@ -20,7 +21,7 @@
       "elszamolasi_allapot": "PAPER_ELSZAMOLHATO",
       "statikus_szerzodes_rendben": true,
       "elo_allapot": "MODELL_ELO_BIZONYITOTT",
-      "odds": 22,
+      "odds": 20,
       "sportadat": 3,
       "ellenorzott": 1,
       "aktiv_modell": 1,
@@ -104,7 +105,7 @@
       "elszamolasi_allapot": "PAPER_ELSZAMOLHATO",
       "statikus_szerzodes_rendben": true,
       "elo_allapot": "MODELL_ELO_BIZONYITOTT",
-      "odds": 76,
+      "odds": 69,
       "sportadat": 31,
       "ellenorzott": 6,
       "aktiv_modell": 6,
@@ -397,13 +398,13 @@
       "modellprofil_rendben": true,
       "elszamolasi_allapot": "PAPER_ELSZAMOLHATO",
       "statikus_szerzodes_rendben": true,
-      "elo_allapot": "MODELL_ELO_BIZONYITOTT",
-      "odds": 43,
+      "elo_allapot": "MODELLBEMENET_KAPUN_ELAKADT",
+      "odds": 46,
       "sportadat": 32,
-      "ellenorzott": 5,
-      "aktiv_modell": 5,
+      "ellenorzott": 0,
+      "aktiv_modell": 0,
       "portfolio": 0,
-      "kovetkezo_teendo": "élő eseményhez aktív modell készült"
+      "kovetkezo_teendo": "az eseményillesztés kész, de a modell előzmény-/tanítási kapuja nem engedte tovább"
     },
     {
       "sportag": "horse_racing",
@@ -580,10 +581,10 @@
       "elszamolasi_allapot": "PAPER_ELSZAMOLHATO",
       "statikus_szerzodes_rendben": true,
       "elo_allapot": "MODELL_ELO_BIZONYITOTT",
-      "odds": 76,
-      "sportadat": 15,
-      "ellenorzott": 13,
-      "aktiv_modell": 13,
+      "odds": 95,
+      "sportadat": 8,
+      "ellenorzott": 16,
+      "aktiv_modell": 16,
       "portfolio": 0,
       "kovetkezo_teendo": "élő eseményhez aktív modell készült"
     },
