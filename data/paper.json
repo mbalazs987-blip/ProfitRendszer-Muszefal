@@ -11914,5 +11914,34 @@
     "szorzo_elony_szazalek": 0.952381,
     "modell_verzio": "sportmodell-2.8-team-strength-coverage-shrink",
     "aktualis_modellkorszak": true
+  },
+  {
+    "id": "b0652bc580321882",
+    "esemeny_id": "78d7086c41db6f68",
+    "sportag": "cricket",
+    "piac": "moneyline",
+    "hazai": "Perth Scorchers",
+    "vendeg": "Sydney Thunder",
+    "resztvevok": [
+      "Perth Scorchers",
+      "Sydney Thunder"
+    ],
+    "kimenetel": "Sydney Thunder",
+    "szorzo": 2.45,
+    "tet_szazalek": 0.02,
+    "tet_osszeg": 2.0,
+    "statusz": "NYITOTT",
+    "eredmeny": null,
+    "nyereseg_veszteseg": 0.0,
+    "dontesi_ido": "2026-12-31T15:03:45.164068+00:00",
+    "esemeny_ideje": "2027-01-02T08:15:00+00:00",
+    "iroda": "PointsBet (AU)",
+    "becsult_esely": 0.545699,
+    "piaci_esely": 0.413265306122449,
+    "varhato_ertek_szazalek": 33.696255,
+    "megbizhatosag": 0.9793691197959691,
+    "szorzo_elony_szazalek": 7.45614,
+    "modell_verzio": "sportmodell-2.8-team-strength-coverage-shrink",
+    "aktualis_modellkorszak": true
   }
 ]
