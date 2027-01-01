@@ -7,8 +7,9 @@
     "VERSENY_ADAPTER_KESZ_ELO_BIZONYITASRA_VAR": 14
   },
   "elo_allapotok": {
-    "MODELL_ELO_BIZONYITOTT": 5,
+    "MODELL_ELO_BIZONYITOTT": 4,
     "ODDS_FORRAS_BEKOETES_HIANYZIK": 28,
+    "PAPER_UTVONAL_ELO_BIZONYITOTT": 1,
     "VAR_AKTIV_ODDSRA": 15
   },
   "sportagak": [
@@ -103,7 +104,7 @@
       "elszamolasi_allapot": "PAPER_ELSZAMOLHATO",
       "statikus_szerzodes_rendben": true,
       "elo_allapot": "MODELL_ELO_BIZONYITOTT",
-      "odds": 26,
+      "odds": 27,
       "sportadat": 30,
       "ellenorzott": 6,
       "aktiv_modell": 6,
@@ -214,13 +215,13 @@
       "modellprofil_rendben": true,
       "elszamolasi_allapot": "PAPER_ELSZAMOLHATO",
       "statikus_szerzodes_rendben": true,
-      "elo_allapot": "MODELL_ELO_BIZONYITOTT",
-      "odds": 4,
+      "elo_allapot": "PAPER_UTVONAL_ELO_BIZONYITOTT",
+      "odds": 6,
       "sportadat": 0,
-      "ellenorzott": 1,
-      "aktiv_modell": 1,
-      "portfolio": 0,
-      "kovetkezo_teendo": "élő eseményhez aktív modell készült"
+      "ellenorzott": 3,
+      "aktiv_modell": 3,
+      "portfolio": 1,
+      "kovetkezo_teendo": "az aktuális jelölt a végső kapun át a PAPER naplóba jutott; ez még nem profitbizonyítás"
     },
     {
       "sportag": "curling",
@@ -397,7 +398,7 @@
       "elszamolasi_allapot": "PAPER_ELSZAMOLHATO",
       "statikus_szerzodes_rendben": true,
       "elo_allapot": "MODELL_ELO_BIZONYITOTT",
-      "odds": 41,
+      "odds": 43,
       "sportadat": 31,
       "ellenorzott": 5,
       "aktiv_modell": 5,
@@ -579,7 +580,7 @@
       "elszamolasi_allapot": "PAPER_ELSZAMOLHATO",
       "statikus_szerzodes_rendben": true,
       "elo_allapot": "MODELL_ELO_BIZONYITOTT",
-      "odds": 145,
+      "odds": 143,
       "sportadat": 10,
       "ellenorzott": 37,
       "aktiv_modell": 37,
@@ -650,7 +651,7 @@
       "statikus_szerzodes_rendben": true,
       "elo_allapot": "VAR_AKTIV_ODDSRA",
       "odds": 0,
-      "sportadat": 18,
+      "sportadat": 30,
       "ellenorzott": 0,
       "aktiv_modell": 0,
       "portfolio": 0,
