@@ -11862,12 +11862,9 @@
     "esemeny_id": "be74d4316913351f",
     "sportag": "cricket",
     "piac": "moneyline",
-    "hazai": "Melbourne Renegades",
-    "vendeg": "Sydney Sixers",
-    "resztvevok": [
-      "Melbourne Renegades",
-      "Sydney Sixers"
-    ],
+    "hazai": null,
+    "vendeg": null,
+    "resztvevok": null,
     "kimenetel": "Melbourne Renegades",
     "szorzo": 2.35,
     "tet_szazalek": 0.02,
@@ -11891,12 +11888,9 @@
     "esemeny_id": "56130b41b6cdaa70",
     "sportag": "cricket",
     "piac": "moneyline",
-    "hazai": "Brisbane Heat",
-    "vendeg": "Hobart Hurricanes",
-    "resztvevok": [
-      "Brisbane Heat",
-      "Hobart Hurricanes"
-    ],
+    "hazai": null,
+    "vendeg": null,
+    "resztvevok": null,
     "kimenetel": "Hobart Hurricanes",
     "szorzo": 2.12,
     "tet_szazalek": 0.01007092750000002,
