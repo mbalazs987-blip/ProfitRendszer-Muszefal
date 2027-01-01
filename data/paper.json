@@ -11937,5 +11937,34 @@
     "szorzo_elony_szazalek": 7.45614,
     "modell_verzio": "sportmodell-2.8-team-strength-coverage-shrink",
     "aktualis_modellkorszak": true
+  },
+  {
+    "id": "52bc49c070551805",
+    "esemeny_id": "ba21ffccb826d54f",
+    "sportag": "cricket",
+    "piac": "moneyline",
+    "hazai": "Adelaide Strikers",
+    "vendeg": "Sydney Sixers",
+    "resztvevok": [
+      "Adelaide Strikers",
+      "Sydney Sixers"
+    ],
+    "kimenetel": "Adelaide Strikers",
+    "szorzo": 2.15,
+    "tet_szazalek": 0.007599080086956521,
+    "tet_osszeg": 0.7599,
+    "statusz": "NYITOTT",
+    "eredmeny": null,
+    "nyereseg_veszteseg": 0.0,
+    "dontesi_ido": "2027-01-01T13:20:36.989287+00:00",
+    "esemeny_ideje": "2027-01-03T08:15:00+00:00",
+    "iroda": "Nordic Bet",
+    "becsult_esely": 0.487028,
+    "piaci_esely": 0.44155844155844154,
+    "varhato_ertek_szazalek": 4.71102,
+    "megbizhatosag": 0.8224019237886467,
+    "szorzo_elony_szazalek": 0.0,
+    "modell_verzio": "sportmodell-2.8-team-strength-coverage-shrink",
+    "aktualis_modellkorszak": true
   }
 ]
