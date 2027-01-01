@@ -1,16 +1,16 @@
 {
   "teljes": {
-    "tetek": 407,
+    "tetek": 409,
     "nyert": 153,
-    "vesztett": 254,
+    "vesztett": 256,
     "visszajar": 0,
-    "megforgatott_toke": 751.6243,
-    "nyereseg_veszteseg": 8.5603,
-    "megterules_szazalek": 1.1389,
-    "talalati_arany_szazalek": 37.5921,
-    "atlag_szorzo": 3.6429,
+    "megforgatott_toke": 754.6314,
+    "nyereseg_veszteseg": 5.5532,
+    "megterules_szazalek": 0.7359,
+    "talalati_arany_szazalek": 37.4083,
+    "atlag_szorzo": 3.636,
     "max_visszaeses": 47.643,
-    "brier_pontszam": 0.228843
+    "brier_pontszam": 0.228979
   },
   "teljes_torteneti": {
     "tetek": null,
@@ -26,10 +26,10 @@
     "brier_pontszam": null
   },
   "clv": {
-    "merheto_tetek": 33,
-    "pozitiv_tetek": 28,
-    "atlagos_zaro_szorzo_ertek_szazalek": 8.5851,
-    "pozitiv_arany_szazalek": 84.85
+    "merheto_tetek": 35,
+    "pozitiv_tetek": 30,
+    "atlagos_zaro_szorzo_ertek_szazalek": 8.3869,
+    "pozitiv_arany_szazalek": 85.71
   },
   "sportag_szerint": {
     "american_football": {
@@ -70,6 +70,19 @@
       "atlag_szorzo": 2.7558,
       "max_visszaeses": 29.0639,
       "brier_pontszam": 0.240021
+    },
+    "cricket": {
+      "tetek": 2,
+      "nyert": 0,
+      "vesztett": 2,
+      "visszajar": 0,
+      "megforgatott_toke": 3.0071,
+      "nyereseg_veszteseg": -3.0071,
+      "megterules_szazalek": -100.0,
+      "talalati_arany_szazalek": 0.0,
+      "atlag_szorzo": 2.235,
+      "max_visszaeses": 3.0071,
+      "brier_pontszam": 0.25674
     },
     "lacrosse": {
       "tetek": 1,
@@ -139,14 +152,14 @@
   },
   "uj_modell_bizonyitasi_minta": {
     "teljes": {
-      "tetek": 213,
+      "tetek": 215,
       "nyert": 87,
-      "vesztett": 126,
+      "vesztett": 128,
       "visszajar": 0,
-      "megforgatott_toke": 382.9109,
-      "nyereseg_veszteseg": 25.6263,
-      "megterules_szazalek": 6.6925,
-      "talalati_arany_szazalek": 40.8451
+      "megforgatott_toke": 385.918,
+      "nyereseg_veszteseg": 22.6192,
+      "megterules_szazalek": 5.8611,
+      "talalati_arany_szazalek": 40.4651
     },
     "sportag_szerint": {
       "american_football": {
@@ -154,6 +167,9 @@
       },
       "basketball": {
         "tetek": 101
+      },
+      "cricket": {
+        "tetek": 2
       },
       "mma": {
         "tetek": 2
