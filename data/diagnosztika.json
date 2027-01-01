@@ -1,5 +1,5 @@
 {
-  "frissitve": "2026-12-31T18:02:50.377603+00:00",
+  "frissitve": "2027-01-01T00:24:06.193272+00:00",
   "integritas_ok": true,
   "szamlalo_egyezik": true,
   "duplikalt_sorok": 0,
@@ -14,7 +14,7 @@
     "ODDS_FORRAS_BEKOETES_HIANYZIK": 28,
     "VAR_AKTIV_ODDSRA": 15
   },
-  "kanonikus_statusz_frissitve": "2026-12-31T17:34:55.312920+00:00",
+  "kanonikus_statusz_frissitve": "2026-12-31T23:49:59.426863+00:00",
   "aktualis_modellkorszak_lezart": 213,
   "torteneti_lezart": 407
 }
