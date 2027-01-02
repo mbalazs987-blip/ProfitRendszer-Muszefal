@@ -11920,12 +11920,9 @@
     "esemeny_id": "78d7086c41db6f68",
     "sportag": "cricket",
     "piac": "moneyline",
-    "hazai": "Perth Scorchers",
-    "vendeg": "Sydney Thunder",
-    "resztvevok": [
-      "Perth Scorchers",
-      "Sydney Thunder"
-    ],
+    "hazai": null,
+    "vendeg": null,
+    "resztvevok": null,
     "kimenetel": "Sydney Thunder",
     "szorzo": 2.45,
     "tet_szazalek": 0.02,
